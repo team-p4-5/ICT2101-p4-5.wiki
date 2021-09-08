@@ -6,9 +6,7 @@ To engineer a integrated platform that provides students with a enriching experi
 ## Concept of Solution
 Through a unique block-programming inspired interface, students can remotely control the movements of a MSP430/MSP432 powered robotic car on a Web UI and attempt to navigate it through multiple checkpoints to reach a end goal. 
 
-This is achieved by providing a variety of commands for students to mix & play with, and ultimately see how the car puts them into action. 
-
-A history of executed commands is also displayed for students to analyse and strategize their next course of action.
+This is achieved by providing a variety of commands for students to mix & play with, and ultimately see how the car puts them into action.
 
 ## Key Features
 - Checkpoint / capture-the-flag based game
